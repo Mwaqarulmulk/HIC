@@ -6,6 +6,7 @@ import Dashboard from './pages/Dashboard';
 import Tasks from './pages/Tasks';
 import Leaderboard from './pages/Leaderboard';
 import Collaboration from './pages/Collaboration';
+import Projects from './pages/Projects';
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
         <Route path="/tasks" element={<Tasks />} />
         <Route path="/leaderboard" element={<Leaderboard />} />
         <Route path="/collaboration" element={<Collaboration />} />
+        <Route path="/projects" element={<Projects />} />
         {/* Fallback for undefined routes */}
         <Route path="*" element={<Navigate to="/dashboard" replace />} />
       </Route>
